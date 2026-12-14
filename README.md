@@ -11,6 +11,12 @@
 
 ---
 
+## Estado
+
+Ativo. Último commit em 2026-12-06 (docs). Próximo passo: a definir.
+
+---
+
 ## 📝 Sobre o Projeto
 
 Afastando-se do modelo clássico e estático de tabuleiro, o **Batalha Naval 2** é um simulador tático em tempo real e turnos desenvolvido com a biblioteca **Pygame**. Nele, os jogadores controlam embarcações customizáveis em um mundo aberto dinâmico dotado de mecânicas avançadas de navegação, economia, furtividade e customização modular de frotas. 
